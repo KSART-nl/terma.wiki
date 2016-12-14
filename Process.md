@@ -9,7 +9,10 @@ abcdefghijklmnopqrstuvwxyz
 #Classify
 
 #Flexion
-
+Adjectiva
+Genera
+Nomina
+Verba
 #Kunstgehalt
 
 #Content
