@@ -16,4 +16,6 @@ Verba
 #Kunstgehalt
 
 #Content
+Pixabay
+Morguefile
 
