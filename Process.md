@@ -20,6 +20,12 @@ Primitivly means looking at the text pattern, and Presumably means using the POS
 Flexion will be collected from languages platforms.
 The flexion that is required is: Adjectiva, Genera, Nomina and Verba.
 
+#Definition
+Definition will be collected from Definition platforms.
+
+#Context
+Context will be extracted from the Definition.
+
 #Kunstgehalt
 Kunstgehalt will be calculated from the amount of results from Search engines.
 A search engine with a API that can be used is Bing.
