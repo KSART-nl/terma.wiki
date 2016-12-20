@@ -10,10 +10,18 @@ abcdefghijklmnopqrstuvwxyz
 #PosTagging
 PosTagging will be done using LaMachine/Frog.
 The XML/Folia-output will be processed using XPATH.
+The desired POS-labels are Adj, N and V.
 
 #Classify
 Classification will be done primitivly and presumably.
 Primitivly means looking at the text pattern, and Presumably means using the POS-label for classifying the term to a certain Expression.
+
+| POS-label  | Flexion | Implications of Expression |
+|---|---|---|
+| Adj | Adjectiva| Stijl |
+| N | Genera | Functie |
+| N | Nomina | Bedrijf, Functie, Exposure, Materiaal,Discipline, Resultaat, Methode, Proces |
+| V | Verba | Techniek, Methode, Proces |
 
 #Flexion
 Flexion will be collected from languages platforms.
