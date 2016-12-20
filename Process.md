@@ -48,7 +48,8 @@ The flexion that is required is: Adjectiva, Genera, Nomina and Verba.
 | Verba | Based on unique values: 1) verleden deelwoord, 2) verleden tijd enkelvoud, 3) verleden tijd meervoud, 4) tegenwoordige tijd enkelvoud 1p, 5) tegenwoordige tijd enkelvoud 2p, verleden tijd meervoud |
 
 #Definition
-Definition will be collected from Definition platforms.
+Definition will be collected from Definition platforms with a API.
+Platform that can be used is Wordnik.
 
 #Context
 Context will be extracted from the Definition.
