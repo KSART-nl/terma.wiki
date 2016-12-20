@@ -2,6 +2,7 @@ A "Contributed Term" is a starting point for Terma. A "Term" belongs to one ore 
 
 The desired ortography of each Expression can be:
 | Expressions | Desired orthography |
+|---|---|
 | Discipline | -kunst |
 | Techniek | Infinitive |
 | Methode, Materiaal, Proces, Exposure, Bedrijf | Singular |
