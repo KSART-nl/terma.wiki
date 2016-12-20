@@ -1,6 +1,6 @@
 A "Contributed Term" is a starting point for Terma. A "Term" belongs to one ore more "Expressions". The following Expressions exist, see corresponding Term-examples: [Bedrijf](https://www.youtube.com/watch?v=H5MfFA0OpIw), [Discipline](https://www.youtube.com/watch?v=xpAR-1e2kpM), Exposure, [Functie](https://www.youtube.com/watch?v=wlvOxT2mWlk), [Materiaal](https://www.youtube.com/watch?v=ECdX8_VUuLo), Methode, Proces, [Resultaat](https://www.youtube.com/watch?v=3yZd_QlXH1Y), Stijl, [Stroming](https://www.youtube.com/watch?v=4ZW6ty6iHf0) and [Techniek](https://www.youtube.com/watch?v=CbKcoA9MRHA).
 
-The desired ortography of each Expression can be, based on the Lemma:
+The desired ortography of each Expression can be, sometimes based on the Lemma:
 
 | Expressions | Desired orthography |
 |---|---|
