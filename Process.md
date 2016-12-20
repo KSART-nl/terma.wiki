@@ -38,6 +38,7 @@ Primitivly means looking at the text pattern, and Presumably means using the POS
 
 #Flexion
 Flexion will be collected from languages platforms.
+Platforms that can be used for conjugations are MijnWoordenBoek or Verbix.
 The flexion that is required is: Adjectiva, Genera, Nomina and Verba.
 
 | Flexion | Expression additions |
