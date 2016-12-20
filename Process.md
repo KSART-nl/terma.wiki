@@ -40,6 +40,17 @@ Primitivly means looking at the text pattern, and Presumably means using the POS
 Flexion will be collected from languages platforms.
 The flexion that is required is: Adjectiva, Genera, Nomina and Verba.
 
+| Flexion | Expression additions |
+| --- | --- |
+| Adjectiva | 1) stellende trap, 2) verbogen stellende trap, 3) s-vorm, 4) vergrotende trap, 5) verbogen vergrotende trap, 6) overtreffende trap, 7) verbogen overtreffende trap|
+| Genera | 1) mannelijk enkelvoudsvorm, 2) mannelijk enkelvoudsvorm met verkleinwoord,
+3) mannelijk meervoudsvorm, 4) mannelijk meervoudsvorm met verkleinwoord,
+5) vrouwelijk enkelvoudsvorm, 6) vrouwelijk enkelvoudsvorm met verkleinwoord,
+7) vrouwelijk meervoudsvorm, 8) vrouwelijk meervoudsvorm met verkleinwoord |
+| Nomina | 1) enkelvoudsvorm, 2) enkelvoudsvorm met verkleinwoord,
+3) meervoudsvorm, 4) meervoudsvorm met verkleinwoord |
+| Verba | Based on unique values: 1) verleden deelwoord, 2) verleden tijd enkelvoud, 3) verleden tijd meervoud, 4) tegenwoordige tijd enkelvoud 1p, 5) tegenwoordige tijd enkelvoud 2p, verleden tijd meervoud |
+
 #Definition
 Definition will be collected from Definition platforms.
 
